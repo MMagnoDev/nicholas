@@ -540,7 +540,7 @@ section[id] {
   bottom: 0;
   width: 58%;
   z-index: 0;
-  background-image: url('../img/Bitmap (4).png');
+  background-image: url('../img/Bitmap (4).webp');
   background-position: center 42%;
   background-repeat: no-repeat;
   background-size: cover;
@@ -828,7 +828,7 @@ section[id] {
    =========================== */
 .mission-section {
   background-color: var(--color-secondary);
-  background-image: linear-gradient(rgba(59, 18, 16, 0.84), rgba(34, 10, 9, 0.88)), url('../img/Bitmap (5).png');
+  background-image: linear-gradient(rgba(59, 18, 16, 0.84), rgba(34, 10, 9, 0.88)), url('../img/Bitmap (5).webp');
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
