@@ -524,8 +524,8 @@ section[id] {
    =========================== */
 .hero-section {
   position: relative;
-  background-color: #140807;
-  min-height: clamp(460px, 36vw, 560px);
+  background-color: #1c0306;
+  min-height: clamp(460px, 34vw, 600px);
   padding: clamp(48px, 6vw, 84px) 0;
   display: flex;
   align-items: center;
@@ -535,17 +535,13 @@ section[id] {
 .hero-section::after {
   content: '';
   position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  width: 58%;
+  inset: 0;
+  width: 100%;
   z-index: 0;
-  background-image: url('../img/Bitmap (4).webp');
-  background-position: center 42%;
+  background-image: url('../img/retrato_banner_site_2560x750.webp');
+  background-position: 68% top;
   background-repeat: no-repeat;
   background-size: cover;
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.85) 32%, #000 65%);
-  mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.85) 32%, #000 65%);
   pointer-events: none;
 }
 
@@ -554,7 +550,7 @@ section[id] {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(90deg, rgba(20, 8, 7, 0.92) 0%, rgba(20, 8, 7, 0.58) 48%, rgba(20, 8, 7, 0.08) 100%);
+  background: linear-gradient(90deg, rgba(28, 3, 6, 0.38) 0%, rgba(28, 3, 6, 0.12) 48%, transparent 62%);
   pointer-events: none;
 }
 
@@ -699,6 +695,9 @@ section[id] {
 .about-photo {
   width: 100%;
   max-width: 390px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 35%;
   margin: 0 auto;
   border-radius: 14px;
   border: 1px solid rgba(113, 64, 60, 0.28);
@@ -1338,11 +1337,11 @@ section[id] {
   }
 
   .hero-section::after {
-    width: 56%;
+    background-position: 76% top;
   }
 
   .hero-content-col {
-    max-width: min(54%, 480px);
+    max-width: min(50%, 460px);
   }
 
   .hero-title {
@@ -1410,20 +1409,26 @@ section[id] {
   }
 
   .hero-section {
-    min-height: clamp(540px, 82vh, 680px);
+    min-height: auto;
     align-items: flex-end;
-    padding: clamp(230px, 54vw, 310px) 0 44px;
+    padding: clamp(255px, 66vw, 330px) 0 44px;
   }
 
   .hero-section::after {
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: auto;
     width: 100%;
-    background-position: center 30%;
-    -webkit-mask-image: none;
-    mask-image: none;
+    height: clamp(290px, 75vw, 380px);
+    background-size: auto 100%;
+    background-position: 73% top;
+    -webkit-mask-image: linear-gradient(to bottom, #000 68%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 68%, transparent 100%);
   }
 
   .hero-section::before {
-    background: linear-gradient(to top, rgba(20, 8, 7, 0.96) 0%, rgba(20, 8, 7, 0.84) 48%, rgba(20, 8, 7, 0.25) 82%, transparent 100%);
+    background: linear-gradient(to top, #1c0306 0%, rgba(28, 3, 6, 0.86) 46%, rgba(28, 3, 6, 0.12) 78%, transparent 100%);
   }
 
   .hero-content-col {
