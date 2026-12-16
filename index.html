@@ -18,14 +18,7 @@
 <body>
   <a class="skip-link" href="#inicio">Ir para o conteúdo</a>
 
-  <!-- Header: Logo + Sticky Navigation -->
-  <header class="site-header" id="inicio">
-    <div class="header-logo-bar">
-      <a href="#inicio" class="logo-link" aria-label="Nicholas Lara Advocacia - Início">
-        <img src="assets/img/logo-header.webp" alt="Nicholas Lara Advocacia" class="logo-img">
-      </a>
-    </div>
-  </header>
+  <!-- Sticky Navigation -->
 
   <div class="sticky-nav-wrapper" id="stickyNav">
     <div class="container nav-bar-inner">
@@ -102,17 +95,21 @@
 
   <main>
     <!-- Hero Section -->
-    <section class="hero-section">
+    <section class="hero-section" id="inicio">
       <div class="hero-container">
         <div class="hero-content-col">
+          <div class="hero-logo-wrap">
+            <span class="hero-logo-line" aria-hidden="true"></span>
+            <img src="assets/img/logo-header.webp" alt="Nicholas Lara Advocacia" class="hero-logo-img">
+            <span class="hero-logo-line" aria-hidden="true"></span>
+          </div>
           <div class="hero-text-box">
-            <p class="hero-eyebrow">NICHOLAS LARA ADVOCACIA</p>
             <h1 class="hero-title">Excelência Técnica,<br>Atuação Estratégica e<br>Atendimento Personalizado.</h1>
             <p class="hero-subtitle">Soluções jurídicas seguras e eficazes para pessoas físicas e empresas em todo o
               Brasil.</p>
           </div>
           <div class="hero-cta-wrap">
-            <a href="#contato" class="btn-primary reveal" data-anim="fadeInLeft">
+            <a href="#contato" class="btn-primary reveal" data-anim="fadeInUp">
               <span class="btn-icon">
                 <svg viewBox="0 0 256 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                   <path
@@ -181,8 +178,14 @@
         </div>
 
         <div class="about-image-col">
-          <img src="assets/img/retrato.webp" alt="Nicholas Lara - Advogado" class="about-photo"
-            loading="lazy">
+          <figure class="about-figure">
+            <img src="assets/img/retrato.webp" alt="Nicholas Lara - Advogado Fundador" class="about-photo"
+              loading="lazy">
+            <figcaption class="about-caption">
+              <span class="about-caption-name">Nicholas Lara</span>
+              <span class="about-caption-role">Advogado Fundador</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
